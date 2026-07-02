@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: aiot-platform
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+
+server:
+  port: 8080
+
+aiot:
+  timeseries:
+    backend: logging
+    influxdb:
+      url: http://127.0.0.1:8086
+      token: demo-token-123456
+      org: raven-org
+      bucket: device-metrics
